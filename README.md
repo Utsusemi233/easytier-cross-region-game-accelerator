@@ -133,7 +133,11 @@ et-game verify
 
 ## 上游与许可
 
-[EasyTier](https://github.com/EasyTier/EasyTier)、[luci-app-easytier](https://github.com/EasyTier/luci-app-easytier)、[WireGuard](https://www.wireguard.com/)、[UDPspeeder](https://github.com/wangyu-/UDPspeeder)、[ZeroTier](https://github.com/zerotier/ZeroTierOne)。隧道、P2P、WireGuard 和纠错算法来自上游；本项目提供部署、分流、状态验证与管理整合。新增代码采用 Apache-2.0，第三方组件保留原许可。
+[EasyTier](https://github.com/EasyTier/EasyTier)、[luci-app-easytier](https://github.com/EasyTier/luci-app-easytier)、[WireGuard](https://www.wireguard.com/)、[UDPspeeder](https://github.com/wangyu-/UDPspeeder)、[ZeroTier](https://github.com/zerotier/ZeroTierOne)。隧道、P2P、WireGuard 和纠错算法来自上游；本项目提供部署、分流、状态验证与管理整合。
+
+本仓库中由 Utsusemi233 授权的原创代码和文档采用 [MITNC-1.1](LICENSE)（MIT + No Capture，源码可见）。此前按 [Apache-2.0](LICENSES/Apache-2.0.txt) 发布的版本仍按原条款使用。
+
+第三方组件和 [Mihomo 扩展](extras/mihomo-fec/) 保留各自的许可。具体范围见 [NOTICE](NOTICE)。
 
 ## 可选 Clash 接入与动态域名
 

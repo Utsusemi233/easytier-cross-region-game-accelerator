@@ -190,7 +190,11 @@ See [public resources](PUBLIC-RESOURCES.md). Shared EasyTier relays, Internet ex
 
 ## 12. Attribution
 
-EasyTier, WireGuard, UDPspeeder, and ZeroTier provide the underlying protocols and algorithms. This project contributes deployment integration, routing management, recovery checks, and LuCI controls. New project code is licensed under Apache-2.0; third-party components retain their own licenses.
+EasyTier, WireGuard, UDPspeeder, and ZeroTier provide the underlying protocols and algorithms. This project contributes deployment integration, routing management, recovery checks, and LuCI controls.
+
+Original code and documentation licensed by Utsusemi233 in this repository use [MITNC-1.1](../LICENSE) (MIT + No Capture, source-available). Versions previously released under [Apache-2.0](../LICENSES/Apache-2.0.txt) remain available under those terms.
+
+Third-party components and the [Mihomo extension](../extras/mihomo-fec/) retain their respective licenses. See [NOTICE](../NOTICE) for the scope.
 
 
 ## 13. Reuse a working OpenWrt FEC gateway

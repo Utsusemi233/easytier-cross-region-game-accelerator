@@ -12,3 +12,16 @@ EasyTier/luci-app-easytier, Apache-2.0, commit
 EasyTier, WireGuard, UDPspeeder and ZeroTier are independent dependencies
 with their respective upstream copyright and licensing. Their algorithms
 and binaries are not relicensed or bundled here.
+
+License scope
+-------------
+MITNC-1.1 (LICENSE) covers original code and documentation that
+Utsusemi233 has the right to license. It does not replace third-party
+terms or change rights granted in earlier Apache-2.0 releases through
+commit 10a1b4891f03d4334e69db2cc03af47685e4efab. The Apache-2.0
+text is preserved in LICENSES/Apache-2.0.txt.
+
+The extras/mihomo-fec/ subtree retains its existing terms. In particular,
+the modified Mihomo distribution remains subject to GPL-3.0. See
+extras/mihomo-fec/LICENSE.MIHOMO and
+extras/mihomo-fec/overlay/component/udpspeeder/NOTICE.md.
